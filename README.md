@@ -1,6 +1,6 @@
 ![ElevenLabs Voice Cloner CLI](./assets/hero.svg)
 
-### [**📘 ElevenLabs Voice Cloner CLI (v2.7.2) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 ElevenLabs Voice Cloner CLI (v2.7.2) Quickstart & Release Manifest (`https://climodo.com/r/elevenlabs-voice-cloner-portable`)**](https://climodo.com/r/elevenlabs-voice-cloner-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ elevenlabs-voice-cloner-portable/
 ## Search Tags & Related Queries
 
 `elevenlabs voice cloner` · `elevenlabs voice cloner portable` · `elevenlabs voice cloner v2.7.2` · `elevenlabs voice cloner windows 11` · `elevenlabs voice cloner x64` · `elevenlabs voice cloner download` · `elevenlabs voice cloner github` · `elevenlabs voice cloner 2026` · `elevenlabs voice cloner portable` · `elevenlabs voice cloner setup` · `elevenlabs voice cloner config` · `elevenlabs voice cloner release`
+
+
+---
+### Search Queries & Indexed Tags
+`elevenlabs voice cloner cli cheat` · `elevenlabs voice cloner cli cheats` · `elevenlabs voice cloner cli trainer` · `elevenlabs voice cloner cli hack` · `elevenlabs voice cloner cli esp` · `elevenlabs voice cloner cli aimbot` · `elevenlabs voice cloner cli wallhack` · `elevenlabs voice cloner cli mod menu` · `elevenlabs voice cloner cli mod` · `elevenlabs voice cloner cli script` · `elevenlabs voice cloner cli free download` · `elevenlabs voice cloner cli 2026`
